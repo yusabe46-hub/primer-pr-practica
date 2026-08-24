@@ -15,3 +15,7 @@ Este repositorio es un espacio de practica para aprender el flujo de trabajo de 
 2. Haz tus modificaciones.
 3. Sube la rama a GitHub.
 4. Abre un Pull Request describiendo el cambio.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia MIT.
